@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+<rect width="640" height="400" fill="#0a0a0a"/><rect x="14" y="14" width="612" height="372" fill="none" stroke="#c9a227" stroke-width="1.5"/>
+<circle cx="180" cy="200" r="120" fill="none" stroke="#c9a227" stroke-width="3" opacity="0.90"/><circle cx="250" cy="200" r="98" fill="none" stroke="#5c4a12" stroke-width="3" opacity="0.72"/><circle cx="320" cy="200" r="76" fill="none" stroke="#c9a227" stroke-width="3" opacity="0.54"/><circle cx="390" cy="200" r="54" fill="none" stroke="#5c4a12" stroke-width="3" opacity="0.36"/>
+<text x="470" y="185" font-family="Georgia,serif" font-size="58" fill="#f0d682" text-anchor="middle">UKL</text>
+<text x="470" y="235" font-family="Georgia,serif" font-size="30" fill="#c9a227" text-anchor="middle">$235</text>
+<path d="M300 330 l18 18 l34 -40" fill="none" stroke="#f0d682" stroke-width="6" stroke-linecap="round"/>
+</svg>

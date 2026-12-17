@@ -59,3 +59,14 @@ Concierge & Priority Links / Specialist Link Verification (4 each).
 Blog rewritten (client guide + sending link safely). Old product/category/
 blog slugs 301 via _redirects. Pages 29, sitemap 29 locs lastmod 2026-12-17,
 verify.py exit 0 (expected_products=16), brand scan 0. Prices plan bands.
+
+## Top-50 exchange products added 17 Dec 2026 (66 total)
+Owner order: add top 50 crypto exchanges as "<Exchange> KYC Link Verification"
+products (list ~/workspace/cloudflare-new/TOP50_EXCHANGES.txt), premium tier
+prices tier1 $249-349 / tier2 $199-249 / tier3 $149-199 varied. New category
+Exchange Link Verification listing all 50 (5 categories total). Direct exchange
+names incl. top brands by explicit owner order — brand exception applied to
+this site's verify config/defaults (other brands still forbidden).
+Pages 80, sitemap 80 locs lastmod 2026-12-17, verify.py exit 0
+(expected_products=66). Home shows top-10 exchange packages + shelf link;
+products index lists all 66.
